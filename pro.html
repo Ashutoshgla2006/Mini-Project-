@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Suraksha Fuel Connect</title>
+
+<link href="D:\Project\Sec.html" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #020617;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* NAVBAR */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 50px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+}
+
+nav h1 {
+  color: #22d3ee;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(135deg,#06b6d4,#3b82f6);
+}
+
+.hero h1 {
+  font-size: 55px;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.hero p {
+  margin-top: 15px;
+  font-size: 20px;
+}
+
+.btn {
+  margin-top: 25px;
+  padding: 12px 25px;
+  background: #22c55e;
+  border-radius: 10px;
+  cursor: pointer;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.1);
+}
+
+/* SECTION */
+.section {
+  padding: 80px 10%;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap: 25px;
+}
+
+.card {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(12px);
+  padding: 25px;
+  border-radius: 15px;
+  transition: 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 0 20px #0ea5e9;
+}
+
+.card h3 {
+  color: #38bdf8;
+  margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 30px;
+  background: black;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {opacity:0; transform: translateY(-20px);}
+  to {opacity:1; transform: translateY(0);}
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h1>🚗 Suraksha Fuel Connect</h1>
+  <div>
+    <a href="#">Home</a>
+    <a href="#about">About</a>
+    <a href="#features">Features</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div>
+    <h1>Suraksha Fuel Connect</h1>
+    <p>Drive Safe • Earn Rewards • Save Fuel</p>
+    <div class="btn" onclick="showAlert()"><a href="D:\Project\Sec.html" class="btn">Get Started</a> </div>
+    
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <h2>About Project</h2>
+  <br>
+  <p>
+    Suraksha-Fuel Connect ek smart system hai jo safe drivers ko reward deta hai.
+    Helmet, documents aur rules follow karne par fuel discount milta hai.
+  </p>
+</section>
+
+<!-- FEATURES -->
+<section class="section" id="features">
+  <h2>Features</h2>
+  <br>
+  <div class="cards">
+
+    <div class="card">
+      <h3>Detection</h3>
+      <p>Number plate aur QR code scanning</p>
+    </div>
+
+    <div class="card">
+      <h3>Verification</h3>
+      <p>FASTag aur cloud data check</p>
+    </div>
+
+    <div class="card">
+      <h3>AI Score</h3>
+      <p>Safety score generate hota hai</p>
+    </div>
+
+    <div class="card">
+      <h3>Reward</h3>
+      <p>Fuel discount milta hai (2%-5%)</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>🙏 Thank You for Your Attention</p>
+</footer>
+
+<script>
+function showAlert(){
+  alert("Welcome to Suraksha Fuel Connect 🚀");
+}
+</script>
+
+</body>
+</html>
